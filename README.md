@@ -3,7 +3,9 @@
 A natural-language **Elasticsearch search** agent built on Google Cloud
 Agent Builder (ADK), Gemini 2.5, and the **Elastic MCP server**.
 
-Open source under Apache 2.0.
+**Live demo:** https://gemini-search-agent-1029931682737.us-central1.run.app
+**Demo video:** https://youtu.be/ZZMm5ujYnJ8 (1:39)
+**License:** Apache 2.0
 
 ## What it does
 
